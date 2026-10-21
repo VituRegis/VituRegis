@@ -28,6 +28,7 @@ Já passei por projetos de **ERP corporativo** (cobrança, NF, Pix), **automaç�
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Grafana k6](https://img.shields.io/badge/Grafana%20k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
 ![Testes Manuais](https://img.shields.io/badge/Testes%20Manuais-4CAF50?style=for-the-badge&logo=checkmarx&logoColor=white)
 
 **Linguagens**
@@ -56,15 +57,14 @@ Já passei por projetos de **ERP corporativo** (cobrança, NF, Pix), **automaç�
 
 ### 🤖 IA no meu fluxo de trabalho
 
-Uso o **Claude** no dia a dia como apoio em QA para revisão de casos de teste, acelerando o ciclo sem abrir mão da validação manual.
+Uso **Claude e Codex** como apoio na análise de requisitos, na identificação de cenários e casos de borda e na criação e revisão de testes automatizados. Reviso o código e os resultados, executo os testes e confronto as sugestões com as regras de negócio. A IA acelera a investigação; a análise crítica, a validação manual e a responsabilidade pela qualidade continuam comigo.
 
 ---
 
 ### 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VituRegis&show_icons=true&theme=default" alt="Estatísticas do GitHub" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VituRegis&theme=default" alt="Streak de commits" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=VituRegis&amp;hide_current_streak=true&amp;hide_longest_streak=true" alt="Total de contribuições no GitHub" height="165"/>
 </p>
 
 <p align="center">
@@ -76,7 +76,7 @@ Uso o **Claude** no dia a dia como apoio em QA para revisão de casos de teste, 
 ### 📫 Contato
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/vitorregis-33227a1b8" target="_blank">
+  <a href="https://www.linkedin.com/in/vitor-regis-33227a1b8/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:vitorregis27@gmail.com">
