@@ -1,88 +1,137 @@
-<h1 align="center">Olá, eu sou o Vitor Regis 👋</h1>
-<h3 align="center">QA Analyst | Automação de Testes | Ex-Dev Full Stack</h3>
+<h1 align="center">Vitor Regis</h1>
+<p align="center"><strong>Analista de QA · Automação de Testes · Experiência em Desenvolvimento Full Stack<br>QA Analyst · Test Automation · Full-Stack Development Background</strong></p>
+
+<p align="center">Maringá, Paraná, Brasil / Brazil</p>
 
 <p align="center">
-  📍 Maringá, PR, Brasil &nbsp;|&nbsp;
-  🎓 Engenharia de Software - UEM
+  <a href="#pt-br">Português (PT-BR)</a> · <a href="#en-us">English (EN-US)</a><br>
+  <a href="mailto:vitorregis27@gmail.com">E-mail / Email</a> ·
+  <a href="https://www.linkedin.com/in/vitor-regis-33227a1b8/">LinkedIn</a> ·
+  <a href="https://github.com/VituRegis">GitHub</a>
 </p>
 
 ---
 
-### 🔎 Sobre mim
+<a id="pt-br"></a>
 
-Sou QA Analyst com experiência em **testes manuais e funcionais, automação de testes (Cypress) e testes de API (Postman)** em aplicações web e mobile. Antes de migrar para Qualidade, atuei três anos como desenvolvedor full stack (VB6, JavaScript, Progress 4GL) — o que me dá uma visão mais profunda de código na hora de planejar cenários de teste, priorizar riscos e reportar bugs com precisão técnica.
+## Português — PT-BR
 
-Já passei por projetos de **ERP corporativo** (cobrança, NF, Pix), **automação de dados** com Python/Pandas e **dashboards** em Power BI. Hoje aplico essa bagagem para garantir estabilidade e qualidade de software.
+### Resumo profissional
 
-- 🧪 Atualmente na **ATAK Sistemas**, atuando com qualidade de software em um **ERP completo para a indústria frigorífica**
-- 💳 Experiência anterior como Analista de Testes na **Cooper Tec**, testando fluxos de Pix e MED
-- 💼 Passagem por ERP corporativo, automação de dados e dashboards
-- 🌱 Cursando Engenharia de Software na UEM (previsão: dez/2026)
-- 🌐 Inglês avançado (B1/B2 Cambridge) · Francês básico
+Analista de QA com experiência em **testes manuais e funcionais, automação com Cypress e testes de API com Postman** em aplicações web e mobile. Atualmente na **ATAK Sistemas**, atuando com qualidade de software em um **ERP completo para a indústria frigorífica**.
 
----
+Tenho três anos de experiência anterior em desenvolvimento full stack com **VB6, JavaScript e Progress 4GL**. Essa base técnica apoia minha análise de requisitos, o planejamento de cenários de teste, a priorização de riscos e o registro de defeitos com precisão técnica. Minha trajetória também inclui ERP corporativo, fluxos de pagamento, automação de dados e dashboards.
 
-### 🛠️ Tecnologias e Ferramentas
+### Experiência profissional
 
-**QA & Automação**
+#### ATAK Sistemas
+**Qualidade de software · Experiência atual**
 
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Grafana k6](https://img.shields.io/badge/Grafana%20k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
-![Testes Manuais](https://img.shields.io/badge/Testes%20Manuais-4CAF50?style=for-the-badge&logo=checkmarx&logoColor=white)
+- Atuação com qualidade de software em um ERP completo voltado à indústria frigorífica.
 
-**Linguagens**
+#### Cooper Tec
+**Analista de Testes · Experiência anterior**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+- Testes de fluxos de Pix e do Mecanismo Especial de Devolução (MED).
 
-**Dados & Banco de Dados**
+#### Experiência anterior em desenvolvimento e dados
+**Desenvolvimento Full Stack · Três anos**
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+- Desenvolvimento com VB6, JavaScript e Progress 4GL.
+- Atuação em projetos de ERP corporativo envolvendo cobrança, notas fiscais e Pix.
+- Experiência com automação de dados usando Python/Pandas e dashboards em Power BI.
 
-**DevOps & Versionamento**
+### Competências técnicas
 
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+| Área | Competências e ferramentas |
+| --- | --- |
+| Qualidade e testes | Testes manuais e funcionais, aplicações web e mobile, planejamento de cenários, análise de riscos e registro de defeitos |
+| Automação e APIs | Cypress, Postman, Pytest, Grafana k6 |
+| Linguagens e desenvolvimento | Python, JavaScript, C, VB6, Progress 4GL, HTML5, CSS3 |
+| Dados e bancos de dados | SQL Server, Oracle SQL, Pandas, Power BI |
+| Versionamento e colaboração | Git, GitHub, GitLab, Azure DevOps |
 
----
+### Formação acadêmica
 
-### 🤖 IA no meu fluxo de trabalho
+**Engenharia de Software — Universidade Estadual de Maringá (UEM)**  
+Em andamento · Previsão de conclusão: dezembro de 2026.
 
-Uso **Claude e Codex** como apoio na análise de requisitos, na identificação de cenários e casos de borda e na criação e revisão de testes automatizados. Reviso o código e os resultados, executo os testes e confronto as sugestões com as regras de negócio. A IA acelera a investigação; a análise crítica, a validação manual e a responsabilidade pela qualidade continuam comigo.
+### Idiomas
 
----
+- **Inglês:** B1/B2 Cambridge.
+- **Francês:** básico.
 
-### 📊 Estatísticas do GitHub
+### IA no trabalho de QA
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=VituRegis&amp;hide_current_streak=true&amp;hide_longest_streak=true" alt="Total de contribuições no GitHub" height="165"/>
-</p>
+Uso **Claude e Codex** como apoio na análise de requisitos, na identificação de cenários e casos de borda e na criação e revisão de testes automatizados. Reviso o código, executo os testes e valido as sugestões com as regras de negócio, mantendo a análise crítica e a responsabilidade pela qualidade.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VituRegis&layout=compact&theme=default" alt="Linguagens mais usadas" />
-</p>
+### Contato
+
+- **E-mail:** [vitorregis27@gmail.com](mailto:vitorregis27@gmail.com)
+- **LinkedIn:** [Vitor Regis](https://www.linkedin.com/in/vitor-regis-33227a1b8/)
+- **GitHub:** [VituRegis](https://github.com/VituRegis)
+
+[Read in English ↓](#en-us)
 
 ---
 
-### 📫 Contato
+<a id="en-us"></a>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/vitor-regis-33227a1b8/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:vitorregis27@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-</p>
+## English — EN-US
 
-<p align="center">✨ Obrigado pela visita!</p>
+### Professional Summary
+
+QA Analyst with experience in **manual and functional testing, test automation with Cypress, and API testing with Postman** for web and mobile applications. Currently working at **ATAK Sistemas**, focusing on software quality for a **comprehensive ERP system for the meat processing industry**.
+
+My background includes three years of full-stack development with **VB6, JavaScript, and Progress 4GL**. This technical foundation supports requirements analysis, test scenario planning, risk prioritization, and precise defect reporting. My experience also spans enterprise ERP systems, payment workflows, data automation, and dashboards.
+
+### Professional Experience
+
+#### ATAK Sistemas
+**Software Quality · Current Position**
+
+- Working on software quality for a comprehensive ERP system serving the meat processing industry.
+
+#### Cooper Tec
+**Test Analyst · Previous Position**
+
+- Tested Pix payment workflows and the Special Refund Mechanism (MED).
+
+#### Previous Development and Data Experience
+**Full-Stack Development · Three Years**
+
+- Developed software using VB6, JavaScript, and Progress 4GL.
+- Worked on enterprise ERP projects involving billing, Brazilian electronic invoices, and Pix payments.
+- Gained experience in data automation with Python/Pandas and dashboard development with Power BI.
+
+### Technical Skills
+
+| Area | Skills and Tools |
+| --- | --- |
+| Quality Assurance and Testing | Manual and functional testing, web and mobile applications, test scenario planning, risk analysis, and defect reporting |
+| Automation and APIs | Cypress, Postman, Pytest, Grafana k6 |
+| Languages and Development | Python, JavaScript, C, VB6, Progress 4GL, HTML5, CSS3 |
+| Data and Databases | SQL Server, Oracle SQL, Pandas, Power BI |
+| Version Control and Collaboration | Git, GitHub, GitLab, Azure DevOps |
+
+### Education
+
+**Software Engineering — Universidade Estadual de Maringá (UEM), Brazil**  
+In progress · Expected graduation: December 2026.
+
+### Languages
+
+- **English:** Cambridge B1/B2.
+- **French:** Basic.
+
+### AI in My QA Workflow
+
+I use **Claude and Codex** to support requirements analysis, identify test scenarios and edge cases, and create and review automated tests. I review the code, run the tests, and validate suggestions against business rules while retaining critical judgment and responsibility for quality.
+
+### Contact
+
+- **Email:** [vitorregis27@gmail.com](mailto:vitorregis27@gmail.com)
+- **LinkedIn:** [Vitor Regis](https://www.linkedin.com/in/vitor-regis-33227a1b8/)
+- **GitHub:** [VituRegis](https://github.com/VituRegis)
+
+[Voltar ao português ↑](#pt-br)
