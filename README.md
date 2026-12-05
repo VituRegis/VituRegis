@@ -8,7 +8,7 @@
 
 ---
 
-### 🔎 About me (Sobre mim)
+### 🔎 Sobre mim (About me)
 
 Sou QA Analyst com experiência em **testes manuais e funcionais, automação de testes (Cypress) e testes de API (Postman)** em aplicações web e mobile. Antes de migrar para Qualidade, atuei três anos como desenvolvedor full stack (VB6, JavaScript, Progress 4GL) — o que me dá uma visão mais profunda de código na hora de planejar cenários de teste, priorizar riscos e reportar bugs com precisão técnica.
 
