@@ -14,7 +14,8 @@ Sou QA Analyst com experiência em **testes manuais e funcionais, automação de
 
 Já passei por projetos de **ERP corporativo** (cobrança, NF, Pix), **automação de dados** com Python/Pandas e **dashboards** em Power BI. Hoje aplico essa bagagem para garantir estabilidade e qualidade de software.
 
-- 🧪 Atualmente como Analista de Testes na **Cooper Tec**, testando fluxos de Pix e MED
+- 🧪 Atualmente na **ATAK Sistemas**, atuando com qualidade de software em um **ERP completo para a indústria frigorífica**
+- 💳 Experiência anterior como Analista de Testes na **Cooper Tec**, testando fluxos de Pix e MED
 - 💼 Passagem por ERP corporativo, automação de dados e dashboards
 - 🌱 Cursando Engenharia de Software na UEM (previsão: dez/2026)
 - 🌐 Inglês avançado (B1/B2 Cambridge) · Francês básico
